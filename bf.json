@@ -1,8 +1,12 @@
 {
-  "key": "bfzy",
-  "name": "暴风",
-  "type": 1,
-  "api": "https://apibfzy.com/api.php/provide/vod",
-  "searchable": 1,
-  "changeable": 1
+  "sites": [
+    {
+      "key": "bfzy",
+      "name": "暴风",
+      "type": 1,
+      "api": "https://apibfzy.com/api.php/provide/vod",
+      "searchable": 1,
+      "changeable": 1
+    }
+  ]
 }
